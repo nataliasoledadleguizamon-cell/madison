@@ -6,6 +6,7 @@
 <title>Madison</title>
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
 <link rel="stylesheet" href="css/style.css">
@@ -14,6 +15,7 @@
 
 <body>
 
+<header>
 <nav class="navbar navbar-expand-lg navbar-dark bg-black">
   <div class="container">
 
@@ -31,32 +33,42 @@
 
   </div>
 </nav>
+</header>
 
+<main>
+
+<!-- CAROUSEL -->
 <div class="carousel-container">
-  <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+  <div id="carouselExample" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
 
     <div class="carousel-inner rounded">
-      <div class="carousel-item active"><img src="img/carousel1.jpg"></div>
-      <div class="carousel-item"><img src="img/carousel2.jpg"></div>
-      <div class="carousel-item"><img src="img/carousel3.jpg"></div>
+      <div class="carousel-item active">
+        <img src="img/carousel1.jpg" class="d-block w-100">
+      </div>
+      <div class="carousel-item">
+        <img src="img/carousel2.jpg" class="d-block w-100">
+      </div>
+      <div class="carousel-item">
+        <img src="img/carousel3.jpg" class="d-block w-100">
+      </div>
     </div>
 
-    <button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
       <span class="carousel-control-prev-icon"></span>
     </button>
 
-    <button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next">
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
       <span class="carousel-control-next-icon"></span>
     </button>
 
   </div>
 </div>
 
+<!-- QUIENES -->
 <section id="quienes" class="container py-5">
   <div class="row align-items-center">
-
     <div class="col-lg-6">
-      <h2>QUIÉNES SOMOS</h2>
+      <h2><i class="fas fa-chair"></i> QUIÉNES SOMOS</h2>
       <p>
         En Madison creemos que cada espacio cuenta una historia, y cada silla forma parte de esos momentos.
         Somos una familia apasionada por la carpintería y el diseño, creando piezas únicas con dedicación.
@@ -69,22 +81,22 @@
     <div class="col-lg-6 text-center">
       <img src="img/quienessomos.jpg" class="img-quienes">
     </div>
-
   </div>
 </section>
 
+<!-- PRODUCTOS -->
 <section id="productos" class="container py-5">
   <h2 class="text-center mb-5">Productos más vendidos</h2>
 
   <div class="row g-4">
 
     <div class="col-md-4">
-      <a href="https://wa.me/5491165623235?text=Hola quiero la silla Fiorella" class="card-link">
+      <a href="https://wa.me/5491165623235?text=Quiero Fiorella" class="card-link">
         <div class="card producto-card">
           <img src="img/Fiorella.jpg">
           <div class="card-body text-center">
             <h5>Fiorella</h5>
-            <p>Diseño moderno y elegante.<br>Ideal para espacios cálidos.<br>Máxima comodidad diaria.</p>
+            <p>Diseño moderno.<br>Elegante.<br>Muy cómoda.</p>
             <p><strong>$145.000</strong></p>
             <span class="btn-wsp">Comprar</span>
           </div>
@@ -93,12 +105,12 @@
     </div>
 
     <div class="col-md-4">
-      <a href="https://wa.me/5491165623235?text=Hola quiero la silla Hannah" class="card-link">
+      <a href="https://wa.me/5491165623235?text=Quiero Hannah" class="card-link">
         <div class="card producto-card">
           <img src="img/hannah.jpg">
           <div class="card-body text-center">
             <h5>Hannah</h5>
-            <p>Estilo moderno y funcional.<br>Ideal para uso diario.<br>Diseño resistente.</p>
+            <p>Funcional.<br>Resistente.<br>Moderna.</p>
             <p><strong>$130.000</strong></p>
             <span class="btn-wsp">Comprar</span>
           </div>
@@ -107,12 +119,12 @@
     </div>
 
     <div class="col-md-4">
-      <a href="https://wa.me/5491165623235?text=Hola quiero la silla Isabella" class="card-link">
+      <a href="https://wa.me/5491165623235?text=Quiero Isabella" class="card-link">
         <div class="card producto-card">
           <img src="img/isabella.jpg">
           <div class="card-body text-center">
             <h5>Isabella</h5>
-            <p>Modelo premium sofisticado.<br>Alta calidad en materiales.<br>Excelente ergonomía.</p>
+            <p>Premium.<br>Alta calidad.<br>Ergonómica.</p>
             <p><strong>$165.000</strong></p>
             <span class="btn-wsp">Comprar</span>
           </div>
@@ -123,52 +135,173 @@
   </div>
 </section>
 
+<!-- GALERIA (CON DESTACADOS MEZCLADOS) -->
 <section id="galeria" class="container py-5">
   <h2 class="text-center mb-5">Galería</h2>
 
   <div class="row g-4">
 
-    
-    <div class="col-md-4"><a href="https://wa.me/5491165623235?text=Hola quiero Lucia" class="card-link"><div class="card producto-card"><img src="img/lucia.jpg"><div class="card-body text-center"><h5>Lucia</h5><p>Diseño moderno y liviano.<br>Ideal para cualquier ambiente.<br>Comodidad garantizada.</p><p><strong>$120.000</strong></p><span class="btn-wsp">Comprar</span></div></div></a></div>
+    <div class="col-md-4">
+      <a href="https://wa.me/5491165623235?text=Quiero Lucia" class="card-link">
+        <div class="card producto-card">
+          <img src="img/lucia.jpg">
+          <div class="card-body text-center">
+            <h5>Lucia</h5>
+            <p>Moderna.<br>Ligera.<br>Cómoda.</p>
+            <p><strong>$120.000</strong></p>
+            <span class="btn-wsp">Comprar</span>
+          </div>
+        </div>
+      </a>
+    </div>
 
-    <div class="col-md-4"><a href="https://wa.me/5491165623235?text=Hola quiero Fiorella" class="card-link"><div class="card producto-card"><img src="img/Fiorella.jpg"><div class="card-body text-center"><h5>Fiorella</h5><p>Diseño moderno y elegante.<br>Ideal para espacios cálidos.<br>Máxima comodidad diaria.</p><p><strong>$145.000</strong></p><span class="btn-wsp">Comprar</span></div></div></a></div>
+    <div class="col-md-4">
+      <a href="https://wa.me/5491165623235?text=Quiero Fiorella" class="card-link">
+        <div class="card producto-card">
+          <img src="img/Fiorella.jpg">
+          <div class="card-body text-center">
+            <h5>Fiorella</h5>
+            <p>Diseño moderno.<br>Elegante.<br>Muy cómoda.</p>
+            <p><strong>$145.000</strong></p>
+            <span class="btn-wsp">Comprar</span>
+          </div>
+        </div>
+      </a>
+    </div>
 
-    <div class="col-md-4"><a href="https://wa.me/5491165623235?text=Hola quiero Valentina" class="card-link"><div class="card producto-card"><img src="img/valentina.jpg"><div class="card-body text-center"><h5>Valentina</h5><p>Elegante y sofisticada.<br>Diseño moderno único.<br>Gran resistencia.</p><p><strong>$150.000</strong></p><span class="btn-wsp">Comprar</span></div></div></a></div>
+    <div class="col-md-4">
+      <a href="https://wa.me/5491165623235?text=Quiero Valentina" class="card-link">
+        <div class="card producto-card">
+          <img src="img/valentina.jpg">
+          <div class="card-body text-center">
+            <h5>Valentina</h5>
+            <p>Elegante.<br>Resistente.<br>Moderna.</p>
+            <p><strong>$150.000</strong></p>
+            <span class="btn-wsp">Comprar</span>
+          </div>
+        </div>
+      </a>
+    </div>
 
-    <div class="col-md-4"><a href="https://wa.me/5491165623235?text=Hola quiero Hannah" class="card-link"><div class="card producto-card"><img src="img/hannah.jpg"><div class="card-body text-center"><h5>Hannah</h5><p>Estilo moderno y funcional.<br>Ideal para uso diario.<br>Diseño resistente.</p><p><strong>$130.000</strong></p><span class="btn-wsp">Comprar</span></div></div></a></div>
+    <div class="col-md-4">
+      <a href="https://wa.me/5491165623235?text=Quiero Hannah" class="card-link">
+        <div class="card producto-card">
+          <img src="img/hannah.jpg">
+          <div class="card-body text-center">
+            <h5>Hannah</h5>
+            <p>Funcional.<br>Resistente.<br>Moderna.</p>
+            <p><strong>$130.000</strong></p>
+            <span class="btn-wsp">Comprar</span>
+          </div>
+        </div>
+      </a>
+    </div>
 
-    <div class="col-md-4"><a href="https://wa.me/5491165623235?text=Hola quiero Rocio" class="card-link"><div class="card producto-card"><img src="img/rocio.jpg"><div class="card-body text-center"><h5>Rocío</h5><p>Versátil y funcional.<br>Ideal uso diario.<br>Diseño moderno.</p><p><strong>$135.000</strong></p><span class="btn-wsp">Comprar</span></div></div></a></div>
+    <div class="col-md-4">
+      <a href="https://wa.me/5491165623235?text=Quiero Rocio" class="card-link">
+        <div class="card producto-card">
+          <img src="img/rocio.jpg">
+          <div class="card-body text-center">
+            <h5>Rocío</h5>
+            <p>Versátil.<br>Funcional.<br>Simple.</p>
+            <p><strong>$135.000</strong></p>
+            <span class="btn-wsp">Comprar</span>
+          </div>
+        </div>
+      </a>
+    </div>
 
-    <div class="col-md-4"><a href="https://wa.me/5491165623235?text=Hola quiero Isabella" class="card-link"><div class="card producto-card"><img src="img/isabella.jpg"><div class="card-body text-center"><h5>Isabella</h5><p>Modelo premium sofisticado.<br>Alta calidad en materiales.<br>Excelente ergonomía.</p><p><strong>$165.000</strong></p><span class="btn-wsp">Comprar</span></div></div></a></div>
+    <div class="col-md-4">
+      <a href="https://wa.me/5491165623235?text=Quiero Isabella" class="card-link">
+        <div class="card producto-card">
+          <img src="img/isabella.jpg">
+          <div class="card-body text-center">
+            <h5>Isabella</h5>
+            <p>Premium.<br>Alta calidad.<br>Ergonómica.</p>
+            <p><strong>$165.000</strong></p>
+            <span class="btn-wsp">Comprar</span>
+          </div>
+        </div>
+      </a>
+    </div>
 
-    <div class="col-md-4"><a href="https://wa.me/5491165623235?text=Hola quiero Martina" class="card-link"><div class="card producto-card"><img src="img/martina.jpg"><div class="card-body text-center"><h5>Martina</h5><p>Minimalista y moderna.<br>Diseño elegante.<br>Perfecta para interiores.</p><p><strong>$155.000</strong></p><span class="btn-wsp">Comprar</span></div></div></a></div>
+    <div class="col-md-4">
+      <a href="https://wa.me/5491165623235?text=Quiero Martina" class="card-link">
+        <div class="card producto-card">
+          <img src="img/martina.jpg">
+          <div class="card-body text-center">
+            <h5>Martina</h5>
+            <p>Minimalista.<br>Liviana.<br>Elegante.</p>
+            <p><strong>$155.000</strong></p>
+            <span class="btn-wsp">Comprar</span>
+          </div>
+        </div>
+      </a>
+    </div>
 
-    <div class="col-md-4"><a href="https://wa.me/5491165623235?text=Hola quiero Olivia" class="card-link"><div class="card producto-card"><img src="img/olivia.jpg"><div class="card-body text-center"><h5>Olivia</h5><p>Sofisticada y premium.<br>Materiales de calidad.<br>Gran durabilidad.</p><p><strong>$170.000</strong></p><span class="btn-wsp">Comprar</span></div></div></a></div>
+    <div class="col-md-4">
+      <a href="https://wa.me/5491165623235?text=Quiero Olivia" class="card-link">
+        <div class="card producto-card">
+          <img src="img/olivia.jpg">
+          <div class="card-body text-center">
+            <h5>Olivia</h5>
+            <p>Premium.<br>Duradera.<br>Alta calidad.</p>
+            <p><strong>$170.000</strong></p>
+            <span class="btn-wsp">Comprar</span>
+          </div>
+        </div>
+      </a>
+    </div>
 
-    <div class="col-md-4"><a href="https://wa.me/5491165623235?text=Hola quiero Teresa" class="card-link"><div class="card producto-card"><img src="img/teresa.jpg"><div class="card-body text-center"><h5>Teresa</h5><p>Clásica con toque moderno.<br>Ideal para cualquier espacio.<br>Comodidad asegurada.</p><p><strong>$140.000</strong></p><span class="btn-wsp">Comprar</span></div></div></a></div>
+    <div class="col-md-4">
+      <a href="https://wa.me/5491165623235?text=Quiero Teresa" class="card-link">
+        <div class="card producto-card">
+          <img src="img/teresa.jpg">
+          <div class="card-body text-center">
+            <h5>Teresa</h5>
+            <p>Clásica.<br>Elegante.<br>Confort.</p>
+            <p><strong>$140.000</strong></p>
+            <span class="btn-wsp">Comprar</span>
+          </div>
+        </div>
+      </a>
+    </div>
 
   </div>
 </section>
 
+<!-- CONTACTO -->
 <section id="contacto" class="contacto py-5">
   <div class="container text-center">
-    <h2>Contacto</h2>
+    <h2><i class="fas fa-phone"></i> Contacto</h2>
 
     <div class="contact-box mx-auto">
-      <input type="text" placeholder="Nombre">
-      <input type="email" placeholder="Email">
-
+      <label>Nombre</label>
+      <input type="text">
+      <label>Email</label>
+      <input type="email">
+      <label>Teléfono</label>
+      <input type="tel">
+      <label>Tipo</label>
+      <select>
+        <option>Consulta</option>
+        <option>Compra</option>
+        <option>Cita</option>
+      </select>
+      <label>Motivo</label>
       <div class="opciones">
-        <label class="opcion"><input type="radio">Consulta</label>
-        <label class="opcion"><input type="radio">Comprar</label>
-        <label class="opcion"><input type="radio">Cita</label>
+        <label class="opcion"><input type="radio" name="t">Consulta</label>
+        <label class="opcion"><input type="radio" name="t">Compra</label>
       </div>
-
-      <textarea placeholder="Mensaje"></textarea>
+      <label>Mensaje</label>
+      <textarea></textarea>
       <button>Enviar</button>
+      <button type="reset">Reset</button>
     </div>
   </div>
 </section>
+
+</main>
 
 <footer class="footer-nav">
   <div class="footer-links">
