@@ -1,0 +1,136 @@
+body {
+  background: #f5efe6;
+  font-family: sans-serif;
+}
+
+.logo-nav {
+  width: 35px;
+  margin-right: 10px;
+}
+
+.marca {
+  color: white;
+  letter-spacing: 3px;
+}
+
+.nav-menu a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.carousel-container {
+  width: 80%;
+  margin: auto;
+}
+
+.carousel img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.img-quienes {
+  width: 80%;
+  max-width: 350px;
+}
+
+.producto-card {
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: all 0.35s ease;
+}
+
+.producto-card:hover {
+  transform: translateY(-12px) scale(1.04);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+}
+
+.producto-card img {
+  height: 280px;
+  object-fit: contain;
+}
+
+.card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.btn-wsp {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 14px;
+  background: #25D366;
+  color: white;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+
+.contacto {
+  background: black;
+  color: white;
+}
+
+.contact-box {
+  max-width: 400px;
+  background: #eee;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  margin: 5px 0;
+}
+
+.opciones {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.opcion {
+  background: #ddd;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.opcion input {
+  display: none;
+}
+
+.opcion:has(input:checked) {
+  background: black;
+  color: white;
+}
+
+
+.footer-nav {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+}
+
+.footer-links a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  opacity: 0.7;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+}
